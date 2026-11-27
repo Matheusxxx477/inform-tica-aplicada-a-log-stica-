@@ -12,6 +12,7 @@ README.md<img width="1313" height="844" alt="Captura de tela 2026-10-28 002943 -
 <img width="1358" height="811" alt="Captura de tela 2026-11-13 225519" src="https://github.com/user-attachments/assets/0d2808e3-e594-4e7e-928a-6441cce13a58" />
 <img width="1636" height="827" alt="Captura de tela 2026-11-13 233840" src="https://github.com/user-attachments/assets/0ec8ff10-3ed7-418b-b8e5-964a03fa8c9a" />
 <img width="1911" height="929" alt="image" src="https://github.com/user-attachments/assets/57703e42-3b12-4131-bf91-7d6cc8d6cfc0" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b7a7de3a-fd67-4eb7-8193-098152163093" />
 
 
 
